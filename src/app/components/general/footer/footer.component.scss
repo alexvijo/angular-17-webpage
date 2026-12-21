@@ -71,6 +71,13 @@ footer{
         left: 0;
         right: 0;
         margin-top: -60px;
+        @media (max-width: 767px) {
+          position: static;
+          margin: 0;
+          padding: 24px 16px calc(24px + env(safe-area-inset-bottom));
+          line-height: 1.6;
+          font-size: 11px;
+        }
 
         a{
             color: $LightSlate;

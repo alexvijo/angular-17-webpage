@@ -6,7 +6,13 @@
 
     .container{
         display: table;
-        height: 100vh;
+        min-height: 100vh;
+        @media (max-width: 992px) {
+          display: block;
+          height: auto;
+          padding-top: 110px;
+          padding-bottom: 90px;
+        }
         width: 100%;
 
         .section-box-banner{
@@ -60,8 +66,8 @@
               text-shadow: 1px 1px 3px #0A182E;
               margin: 0 0 10px 0;
               @media (max-width: 600px) {
-                font-size: 66px;
-                line-height: 50px;
+                font-size: clamp(38px, 12vw, 56px);
+                line-height: 1.1;
               }
             }
 
@@ -81,8 +87,8 @@
               margin: 0;
               text-shadow: 1px 1px 3px #0A182E;
               @media (max-width: 600px) {
-                font-size: 62px;
-                line-height: 48px;
+                font-size: clamp(30px, 9vw, 46px);
+                line-height: 1.15;
               }
             }
 
@@ -94,8 +100,8 @@
               color: #a9b4d4;
               text-shadow: 1px 1px 3px #0A182E;
               @media (max-width: 600px) {
-                font-size: 18px;
-                line-height: 26px;
+                font-size: 16px;
+                line-height: 24px;
               }
             }
 
