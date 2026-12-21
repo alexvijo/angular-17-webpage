@@ -2,6 +2,7 @@
   <div class="container">
     <a class="navbar-brand text-light" [routerLink]="['/', languageFormControl.value || languageService.getLanguage(), 'inicio']">
       <!--<img src='assets/images/logo.png' width='25' />-->
+      <span class="xmas" [hidden]="!christmas" aria-hidden="true" title="¡Felices fiestas!"><span class="xmas-santa">🎅</span><span class="xmas-tree">🎄</span></span>
     </a>
     <ul ngbNav #nav="ngbNav" class="menu-ul">
       <li ngbNavItem>
@@ -139,3 +140,11 @@
     </div>
   </div>
 </nav>
+
+<div class="snow" [hidden]="!christmas" aria-hidden="true">
+  @for (f of snowflakes; track $index) {
+    <span class="flake" [style.left.%]="f.left" [style.width.px]="f.size" [style.height.px]="f.size"
+      [style.opacity]="f.opacity" [style.animation-duration.s]="f.duration" [style.animation-delay.s]="f.delay"
+      [style.--drift.px]="f.drift"></span>
+  }
+</div>

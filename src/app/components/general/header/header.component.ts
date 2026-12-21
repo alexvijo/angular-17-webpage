@@ -1,9 +1,9 @@
-import { ChangeDetectionStrategy, Component, HostListener, OnInit, ViewChild } from '@angular/core';
+import { ChangeDetectionStrategy, Component, HostListener, OnInit, ViewChild, PLATFORM_ID, inject } from '@angular/core';
 import { FormControl } from '@angular/forms';
 import { NavigationEnd, Router, RouterModule } from '@angular/router';
 import { Language, LanguageService } from '../../../services/language.service';
 import { TranslateModule} from '@ngx-translate/core';
-import { CommonModule } from '@angular/common';
+import { CommonModule, isPlatformBrowser } from '@angular/common';
 import { NgbDropdown, NgbModule, NgbNavModule } from '@ng-bootstrap/ng-bootstrap';
 import { filter } from 'rxjs';
 
@@ -21,6 +21,17 @@ export class HeaderComponent implements OnInit {
   languageFormControl: FormControl= new FormControl();
   cvName: string = "";
   activePage: string = '';
+  christmas = false;
+  // Copos de nieve: posición, tamaño, duración y retardo pseudoaleatorios pero estables
+  snowflakes = Array.from({ length: 40 }, (_, i) => ({
+    left: (i * 37) % 100,
+    size: 2 + ((i * 7) % 5),
+    duration: 9 + ((i * 5) % 10),
+    delay: -((i * 3) % 14),
+    drift: ((i * 11) % 40) - 20,
+    opacity: 0.25 + ((i * 13) % 5) / 12
+  }));
+  private platformId = inject(PLATFORM_ID);
 
   @ViewChild('myDropdown') myDropdown!: NgbDropdown;
 
@@ -30,6 +41,12 @@ export class HeaderComponent implements OnInit {
   ) { }
 
   ngOnInit(): void {
+    if (isPlatformBrowser(this.platformId)) {
+      // Decoración navideña: del 19 de diciembre al 6 de enero (ambos incluidos)
+      const now = new Date();
+      const m = now.getMonth(), d = now.getDate();
+      this.christmas = (m === 11 && d >= 19) || (m === 0 && d <= 6);
+    }
     this.languageFormControl.setValue(this.languageService.getLanguage(), { emitEvent: false });
     this.updateActivePage();
 

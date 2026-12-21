@@ -174,3 +174,27 @@
 }
 
 
+
+.job-card { cursor: pointer; }
+
+@media (max-width: 768px){
+    .image-grid {
+        flex-direction: column;
+        flex-wrap: nowrap;
+        gap: 0;
+    }
+    .job-card {
+        width: 100%;
+        border-bottom: 1px solid $LightestNavy;
+    }
+    .job-image { display: none; }
+    .company-tab-content {
+        max-width: none;
+        min-height: 0;
+        padding: 14px 0;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        line-height: 1.3;
+    }
+}

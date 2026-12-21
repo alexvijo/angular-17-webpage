@@ -144,15 +144,17 @@
         left: 0;
         right: 0;
         bottom: 0;
-        width: 36px;
+        width: 44px;
         height: 60px;
         cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
         z-index: 11;
         .hamburger-menu,
         .hamburger-menu:after,
         .hamburger-menu:before {
-            width: 36px;
-            height: 1.5px;
+            width: 28px;
+            height: 2px;
+            border-radius: 2px;
         }
         .hamburger-menu {
             position: relative;
@@ -298,4 +300,44 @@
     .arrow-active {
         visibility: inherit;
     }
+}
+
+.xmas {
+    display: inline-flex;
+    align-items: flex-end;
+    gap: 2px;
+    font-size: 30px;
+    line-height: 1;
+    user-select: none;
+    &[hidden] { display: none; }
+    .xmas-santa { display: inline-block; transform-origin: 50% 90%; animation: xmas-wave 2.4s ease-in-out infinite; }
+    .xmas-tree { display: inline-block; animation: xmas-twinkle 1.8s ease-in-out infinite; filter: drop-shadow(0 0 6px rgba(244, 30, 162, 0.5)); }
+    @media (max-width: 480px) { font-size: 26px; }
+    @media (prefers-reduced-motion: reduce) { .xmas-santa, .xmas-tree { animation: none; } }
+}
+@keyframes xmas-wave { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(6deg); } }
+@keyframes xmas-twinkle { 0%, 100% { filter: drop-shadow(0 0 3px rgba(244, 30, 162, 0.3)); } 50% { filter: drop-shadow(0 0 10px rgba(255, 220, 80, 0.8)); } }
+
+.snow {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 8;
+    &[hidden] { display: none; }
+    .flake {
+        position: absolute;
+        top: -12px;
+        border-radius: 50%;
+        background: #fff;
+        box-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
+        animation: snow-fall linear infinite;
+        will-change: transform;
+    }
+    @media (prefers-reduced-motion: reduce) { display: none; }
+}
+@keyframes snow-fall {
+    0%   { transform: translate3d(0, 0, 0); }
+    50%  { transform: translate3d(var(--drift, 10px), 55vh, 0); }
+    100% { transform: translate3d(calc(var(--drift, 10px) * -1), 110vh, 0); }
 }

@@ -10,8 +10,8 @@
       <div class="jobs-tabs" data-aos="fade-up" data-aos-duration="1000">
         <div class="image-grid">
           @for (job of ("Experience.Jobs" | translate); track job.Tab) {
-            <div [title]="job.Tab">
-              <div (click)="openLink(job.Date)" [title]="job.Date">
+            <div class="job-card" [title]="job.Tab" (click)="openLink(job.Date)">
+              <div class="job-image" [title]="job.Date">
                 <div class="img-background" [style.background-image]="getBackgroundImage(job.imageUrl)"></div>
               </div>
               <div class="company-tab-content" [title]="job.Title">{{job.Tab}}</div>

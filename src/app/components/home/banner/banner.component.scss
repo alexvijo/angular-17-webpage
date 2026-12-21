@@ -60,14 +60,16 @@
 
             .alex-vicente {
               color: #cdcaca;
-              font-weight: 500;
+              font-weight: 100;
               font-size: 74px;
               line-height: 54px;
               text-shadow: 1px 1px 3px #0A182E;
-              margin: 0 0 10px 0;
+              margin: 0;
+              letter-spacing: -0.02em;
+              font-weight: 100;
               @media (max-width: 600px) {
                 font-size: clamp(38px, 12vw, 56px);
-                line-height: 1.1;
+                line-height: 0.92;
               }
             }
 
@@ -88,7 +90,7 @@
               text-shadow: 1px 1px 3px #0A182E;
               @media (max-width: 600px) {
                 font-size: clamp(30px, 9vw, 46px);
-                line-height: 1.15;
+                line-height: 0.92;
               }
             }
 
@@ -105,7 +107,19 @@
               }
             }
 
+            .banner-pretitle { letter-spacing: 0.08em; }
+            .front-developer { letter-spacing: -0.01em; }
+            ::ng-deep .front-developer .role-part { white-space: nowrap; }
+            @media (max-width: 600px) {
+              ::ng-deep .front-developer .role-part { display: block; }
+              ::ng-deep .front-developer .role-dot { display: none; }
+            }
+            .banner-description { max-width: 34em; }
             .banner-description p {
+              line-height: 1.4;
+              color: #a9b4d4;
+              @media (max-width: 600px) { font-size: 19px; }
+              letter-spacing: 0.1px;
               text-shadow: 1px 1px 3px #0A182E;
             }
         }
