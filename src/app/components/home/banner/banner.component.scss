@@ -113,12 +113,13 @@
             @media (max-width: 600px) {
               ::ng-deep .front-developer .role-part { display: block; }
               ::ng-deep .front-developer .role-dot { display: none; }
+              ::ng-deep .front-developer .role-part:last-child { font-size: 1.25em; }
             }
             .banner-description { max-width: 34em; }
             .banner-description p {
               line-height: 1.4;
               color: #a9b4d4;
-              @media (max-width: 600px) { font-size: 19px; }
+              @media (max-width: 600px) { font-size: clamp(20px, 5.6vw, 26px); }
               letter-spacing: 0.1px;
               text-shadow: 1px 1px 3px #0A182E;
             }

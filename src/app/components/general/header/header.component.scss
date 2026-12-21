@@ -31,6 +31,7 @@
         li{
           a{
             display: flex !important;
+            align-items: baseline !important;
           }
           .cv-btn{
             width: fit-content !important;
@@ -92,10 +93,10 @@
                     font-size: 16px;
                     margin: 0px auto 10px;
                     span {
-                        display: block;
+                        display: inline;
                         color: $Green;
                         font-size: 14px;
-                        margin-bottom: 5px;
+                        margin-right: 0.4em;
                     }
                     a {
                         display: inline-block;
@@ -133,8 +134,12 @@
     .nav-number {
         color: $Green;
         font-size: 12px;
+        line-height: 1;
+        margin-right: 0.5em;
     }
     .nav-text{
+      display: inline-flex;
+      align-items: baseline;
       color: $LightestSlate !important;
       padding-bottom: 4px;
       line-height: 1.4em;

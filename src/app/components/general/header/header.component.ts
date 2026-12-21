@@ -26,8 +26,8 @@ export class HeaderComponent implements OnInit {
   snowflakes = Array.from({ length: 40 }, (_, i) => ({
     left: (i * 37) % 100,
     size: 2 + ((i * 7) % 5),
-    duration: 9 + ((i * 5) % 10),
-    delay: -((i * 3) % 14),
+    duration: 22 + ((i * 5) % 16),
+    delay: -((i * 7) % 36),
     drift: ((i * 11) % 40) - 20,
     opacity: 0.25 + ((i * 13) % 5) / 12
   }));
