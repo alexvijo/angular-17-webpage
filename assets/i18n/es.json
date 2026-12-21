@@ -1,6 +1,6 @@
 {
     "Header.init": "Inicio",
-    "Header.Item0": "/&nbsp;&nbsp;",
+    "Header.Item0": "Inicio",
     "Header.Item1": "Sobre mi",
     "Header.Item2": "Laboratorio",
     "Header.Item3": "Me interesa",
@@ -8,8 +8,8 @@
     "Header.Item5": "Blog",
 
     "Banner.Pretitle": "Hola, soy",
-    "Banner.Role": "<span class='role-part'>AI Engineer</span><span class='role-dot'> · </span><span class='role-part'>Full‑stack</span>",
-    "Banner.Description": "Desarrollador Full Stack con más de 10 años de experiencia, trabajo en remoto. Llevo productos con IA de la idea a producción: diseño, desarrollo, testing y despliegue.<br>El criterio lo pongo yo; el resto, lo hacen los agentes IA<span class='blinking-cursor'>_</span>",
+    "Banner.Role": "<span class='role-part'>AI Engineer</span><span class='role-dot'> </span><span class='role-part'>Full‑stack</span>",
+    "Banner.Description": "Desarrollador generalista de software con más de 10 años de experiencia, trabajo en remoto. Llevo productos con la ayuda de la IA de la idea a producción: diseño, desarrollo, testing y despliegue.<br>El criterio lo pongo yo; el resto, lo hacen los agentes<span class='blinking-cursor'>_</span>",
     "Skills.AI Engineering": "Integrar modelos existentes en producto: APIs de LLM, evaluación, contexto, tokens y observabilidad.",
     "Skills.Agentes IA": "Orquestación de sistemas multiagente con LangGraph y LangChain, con humano en el bucle.",
     "Skills.MCP": "Conecto agentes de IA a herramientas, APIs y datos de negocio mediante Model Context Protocol.",
