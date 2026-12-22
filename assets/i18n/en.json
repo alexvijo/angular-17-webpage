@@ -9,7 +9,7 @@
 
   "Banner.Pretitle": "Hi, my name is",
   "Banner.Role": "<span class='role-part'>AI Engineer</span><span class='role-dot'> </span><span class='role-part'>Full‑stack</span>",
-  "Banner.Description": "Generalist Software Developer with 10+ years of experience, working remotely. I take products from idea to production with the help of AI: design, development, testing and deployment.<br>I bring the judgment; the agents handle the rest<span class='blinking-cursor'>_</span>",
+  "Banner.Description": "Generalist software developer with 10+ years of experience, working remotely. I take products from idea to production —design, development, testing and deployment— and use AI as a working tool, always with human judgment and review.<br>Available to join a team or collaborate on projects<span class='blinking-cursor'>_</span>",
   "Skills.AI Engineering": "Integrating existing models into products: LLM APIs, evals, context, tokens and observability.",
   "Skills.Agentes IA": "Multi-agent orchestration with LangGraph and LangChain, human in the loop.",
   "Skills.MCP": "Connecting AI agents to tools, APIs and business data through the Model Context Protocol.",
@@ -78,6 +78,13 @@
       "impact": "Ten years working directly with clients: responsive, accessible UIs, SPAs on REST APIs and custom WordPress themes."
     }
   ],
+  "Values.Title": "How I work",
+  "Values.Items": [{"title": "Reliability", "text": "I deliver what I commit to and flag early when something slips. I prefer an honest estimate to a promise I can't keep."}, {"title": "Verifiable quality", "text": "Automated tests, code review and continuous integration. Everything I deliver I can explain and maintain."}, {"title": "Clear communication", "text": "I explain technical decisions in terms the business side understands too, and document what others will have to maintain."}, {"title": "Open mind", "text": "I listen, welcome feedback and change approach when there are better arguments. I keep learning, from Angular to AI agents."}, {"title": "Responsible use of AI", "text": "AI speeds things up, but accountability is mine: I review, validate, protect data and keep security and cost in mind."}],
+  "Avail.Title": "Languages and availability",
+  "Avail.LangsLabel": "Languages",
+  "Avail.Langs": [{"name": "Spanish", "level": "Native"}, {"name": "Catalan", "level": "Native"}, {"name": "English", "level": "B2"}],
+  "Avail.Label": "Availability",
+  "Avail.Items": [{"label": "Work mode", "value": "Remote"}, {"label": "Notice period", "value": "15 days"}, {"label": "Engagement", "value": "Permanent role or freelance projects"}, {"label": "Location", "value": "Barcelona, Spain"}],
   "AboutMe.ToolsTitle": "My everyday tools",
   "Experience.Title": "Interests",
   "InterestQuotes.Title": "I'm interested in what they say",
@@ -406,8 +413,8 @@
         "answer": "LLM APIs, MCP, LangGraph, Angular, TypeScript, Node.js, Spring Boot, testing, observability and continuous delivery."
       }
     ],
-    "Contact.Title": "Write to get in touch!",
-    "Contact.Content": "Have a process to automate, an AI product to launch or a team to strengthen? Tell me about it and I'll get back to you as soon as I see your message.",
+    "Contact.Title": "Let's talk",
+    "Contact.Content": "Looking to strengthen your team with a reliable technical profile, or need an AI project taken end to end? Write to me and I'll reply as soon as I see your message, usually within 24 working hours.",
     "Contact.Btn": "Send me an email",
     "Contact.Btnwhatsapp": "Send me a WhatsApp message",
     "Contact.Btnlinkedin": "Connect on LinkedIn"

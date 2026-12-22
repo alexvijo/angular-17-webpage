@@ -138,7 +138,7 @@ Alex Vicente is an AI Engineer who builds complete products on top of existing A
 ---
 
 ## Perfil (es)
-AI Engineer Full‑stack — Desarrollador generalista de software con más de 10 años de experiencia, trabajo en remoto. Llevo productos con la ayuda de la IA de la idea a producción: diseño, desarrollo, testing y despliegue.El criterio lo pongo yo; el resto, lo hacen los agentes
+AI Engineer Full‑stack — Desarrollador de software generalista con más de 10 años de experiencia, en remoto. Llevo productos de la idea a producción —diseño, desarrollo, testing y despliegue— y uso la IA como herramienta de trabajo, siempre con criterio y revisión humana.Disponible para incorporarme a un equipo o colaborar en proyectos
 
 Soy Alex (Alejandro) Vicente, desarrollador Full Stack y AI Engineer en Barcelona, un ingeniero de software generalista: me muevo con soltura entre producto, frontend, backend, datos e inteligencia artificial.
 Más que en una tecnología concreta, me especializo en resolver problemas: entender el negocio, dividir lo complejo en partes manejables y elegir la herramienta adecuada para cada caso.
@@ -180,7 +180,7 @@ Q: ¿Qué stack técnico utilizo?
 A: APIs de LLM, MCP, LangGraph, Angular, TypeScript, Node.js, Spring Boot, testing, observabilidad y despliegue continuo.
 
 ## Profile (en)
-AI Engineer Full‑stack — Generalist Software Developer with 10+ years of experience, working remotely. I take products from idea to production with the help of AI: design, development, testing and deployment.I bring the judgment; the agents handle the rest
+AI Engineer Full‑stack — Generalist software developer with 10+ years of experience, working remotely. I take products from idea to production —design, development, testing and deployment— and use AI as a working tool, always with human judgment and review.Available to join a team or collaborate on projects
 
 I'm Alex (Alejandro) Vicente, a Full Stack Developer and AI Engineer in Barcelona — a generalist software engineer, comfortable moving across product, frontend, backend, data and artificial intelligence.
 Rather than a single technology, my specialty is solving problems: understanding the business, breaking complexity into manageable pieces and picking the right tool for each job.
