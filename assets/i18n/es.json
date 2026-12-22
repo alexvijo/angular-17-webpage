@@ -9,7 +9,7 @@
 
     "Banner.Pretitle": "Hola, soy",
     "Banner.Role": "<span class='role-part'>AI Engineer</span><span class='role-dot'> </span><span class='role-part'>Full‑stack</span>",
-    "Banner.Description": "Desarrollador de software generalista con más de 10 años de experiencia, en remoto. Llevo productos de la idea a producción —diseño, desarrollo, testing y despliegue— y uso la IA como herramienta de trabajo, siempre con criterio y revisión humana.<br>Disponible para incorporarme a un equipo o colaborar en proyectos<span class='blinking-cursor'>_</span>",
+    "Banner.Description": "Desarrollador generalista de software con más de 10 años de experiencia, trabajo en remoto. Llevo productos con la ayuda de la IA de la idea a producción: diseño, desarrollo, testing y despliegue.<br>El criterio lo pongo yo; el resto, lo hacen los agentes<span class='blinking-cursor'>_</span>",
     "Skills.AI Engineering": "Integrar modelos existentes en producto: APIs de LLM, evaluación, contexto, tokens y observabilidad.",
     "Skills.Agentes IA": "Orquestación de sistemas multiagente con LangGraph y LangChain, con humano en el bucle.",
     "Skills.MCP": "Conecto agentes de IA a herramientas, APIs y datos de negocio mediante Model Context Protocol.",
@@ -78,13 +78,6 @@
         "impact": "Diez años trabajando directamente con clientes: interfaces responsive y accesibles, SPAs sobre APIs REST y temas WordPress a medida."
       }
     ],
-    "Values.Title": "Cómo trabajo",
-    "Values.Items": [{"title": "Fiabilidad", "text": "Cumplo lo que acuerdo y aviso pronto si algo se desvía. Prefiero una estimación honesta a una promesa que no pueda sostener."}, {"title": "Calidad verificable", "text": "Pruebas automáticas, revisión de código e integración continua. Todo lo que entrego lo puedo explicar y mantener."}, {"title": "Comunicación clara", "text": "Explico las decisiones técnicas en términos que entienda también negocio, y documento lo que otros tendrán que mantener."}, {"title": "Mente abierta", "text": "Escucho, acepto el feedback y cambio de enfoque cuando hay mejores argumentos. Aprendo de forma continua: de Angular a agentes de IA."}, {"title": "Uso responsable de la IA", "text": "La IA acelera, pero la responsabilidad es mía: reviso, valido, protejo los datos y tengo en cuenta la seguridad y el coste."}],
-    "Avail.Title": "Idiomas y disponibilidad",
-    "Avail.LangsLabel": "Idiomas",
-    "Avail.Langs": [{"name": "Español", "level": "Nativo"}, {"name": "Català", "level": "Nativo"}, {"name": "English", "level": "B2"}],
-    "Avail.Label": "Disponibilidad",
-    "Avail.Items": [{"label": "Modalidad", "value": "Remoto"}, {"label": "Preaviso", "value": "15 días"}, {"label": "Colaboración", "value": "Contrato en plantilla o proyectos como freelance"}, {"label": "Ubicación", "value": "Barcelona, España"}],
     "AboutMe.ToolsTitle": "Mis herramientas del día a día",
     "Experience.Title": "Me interesa lo que dicen",
     "InterestQuotes.Title": "Me interesa",
@@ -413,8 +406,8 @@
         "answer": "APIs de LLM, MCP, LangGraph, Angular, TypeScript, Node.js, Spring Boot, testing, observabilidad y despliegue continuo."
       }
     ],
-    "Contact.Title": "Hablemos",
-    "Contact.Content": "¿Buscas reforzar tu equipo con un perfil técnico fiable, o necesitas un proyecto con IA llevado de principio a fin? Escríbeme y te responderé en cuanto vea tu mensaje, normalmente en menos de 24 h laborables.",
+    "Contact.Title": "¡Escríbeme para contactar!",
+    "Contact.Content": "¿Tienes un proceso que automatizar, un producto con IA que lanzar o un equipo que reforzar? Cuéntamelo y te responderé tan pronto vea tu mensaje.",
     "Contact.Btn": "Envíame un email",
     "Contact.Btnwhatsapp": "Mándame un whatsapp",
     "Contact.Btnlinkedin": "Conéctate en LinkedIn"
