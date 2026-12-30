@@ -1,5 +1,9 @@
 @use "./variables" as *;
 
+html{
+    overflow-x: clip;
+}
+
 body{
     margin: 0;
     text-rendering: optimizeLegibility;

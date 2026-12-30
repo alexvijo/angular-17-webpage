@@ -95,6 +95,9 @@
     }
 
     .tools-orbit-wrapper{
+        --orbit-r: 100px;
+        --orbit-sx: 1.85;
+        overflow-x: clip;
         width: 100%;
         max-width: 620px;
         margin: 20px auto 0;
@@ -110,7 +113,7 @@
         margin: 0 auto;
         border: 1px solid $LightestNavy;
         border-radius: 50%;
-        transform: scaleX(1.85);
+        transform: scaleX(var(--orbit-sx));
     }
 
     .tools-orbit{
@@ -130,7 +133,7 @@
         width: 44px;
         height: 44px;
         margin: -22px 0 0 -22px;
-        transform: rotate(var(--angle)) translateX(100px) rotate(calc(var(--angle) * -1));
+        transform: rotate(var(--angle)) translateX(var(--orbit-r)) rotate(calc(var(--angle) * -1));
     }
 
     .tool-orbit-spin-counter{
@@ -151,13 +154,13 @@
         background: $LightNavy;
         border: 1px solid $LightestNavy;
         box-shadow: 0 0 0 4px #000000;
-        transform: scaleX(0.54);
+        transform: scaleX(calc(1 / var(--orbit-sx)));
 
         img{
             width: 24px;
             height: 24px;
             object-fit: contain;
-            transform: scaleX(1.85);
+            transform: scaleX(var(--orbit-sx));
         }
     }
 
@@ -165,7 +168,7 @@
         display: inline-block;
         font-size: 20px;
         line-height: 1;
-        transform: scaleX(1.85);
+        transform: scaleX(var(--orbit-sx));
     }
 
     .tool-orbit-label{
@@ -173,7 +176,7 @@
         top: 100%;
         left: 50%;
         margin-top: 6px;
-        transform: translateX(-50%) scaleX(1.85);
+        transform: translateX(-50%) scaleX(var(--orbit-sx));
         transform-origin: top center;
         white-space: nowrap;
         font-size: 10px;
@@ -296,4 +299,22 @@
     color: $LightSlate;
     font-size: 16px;
     line-height: 1.5;
+}
+
+/* Móvil: la órbita (más ancha que alta por el scaleX) no debe sobrepasar la pantalla */
+@media (max-width: 575px){
+    .about .tools-orbit-wrapper{
+        --orbit-r: 72px;
+        --orbit-sx: 1.4;
+    }
+    .about .tools-orbit-track{
+        max-width: 144px;
+    }
+}
+
+/* Entre 501 y 767px el marco decorativo de la foto se salía por la derecha */
+@media (max-width: 767px){
+    .about .about-img-container:after{
+        width: calc(100% - 19px);
+    }
 }

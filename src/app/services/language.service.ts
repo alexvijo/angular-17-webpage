@@ -1,5 +1,4 @@
 import { Inject, Injectable, PLATFORM_ID, DOCUMENT } from '@angular/core';
-import { isPlatformBrowser } from '@angular/common';
 import { TranslateService } from '@ngx-translate/core';
 import { BehaviorSubject } from 'rxjs';
 
@@ -33,9 +32,8 @@ export class LanguageService {
       }
 
       private getLanguageFromPath(): Language | null {
-        if (!isPlatformBrowser(this.platformId)) {
-          return null;
-        }
+        // También en SSR/prerender: document.location refleja la URL renderizada,
+        // así las páginas /en/... se prerenderizan en inglés y no en español.
         const path = this.document.location?.pathname || '';
         const firstSegment = path.split('?')[0].split('#')[0].split('/').filter(Boolean)[0];
 
@@ -54,5 +52,6 @@ export class LanguageService {
         this.translateService.setDefaultLang(language);
         this.translateService.use(language);
         this.languageSubject.next(language);
+        this.document.documentElement?.setAttribute('lang', language);
       }
 }
